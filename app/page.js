@@ -10,7 +10,7 @@ export default async function Home() {
   return (
     <div>
     <section>
-      <p className={utilStyles.headingMd}>layout.jsファイルは自動で読まれる</p>
+      <p className={utilStyles.headingMd}>試しに変更してみる。<br />layout.jsファイルは自動で読まれる</p>
     </section>
     <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
     <h2>セクションのタイトル</h2>
